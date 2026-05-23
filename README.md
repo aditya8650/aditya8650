@@ -1,54 +1,62 @@
-<h1 align="center">Hi 👋, I'm Aditya Saini</h1>
-<h3 align="center">💻 B.Tech CSE Student | 🚀 Tech Enthusiast | 🤖 AI & Automation Learner</h3>
+# Hi 👋, I'm Aditya Saini
 
-<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<div align="center">
 
-- 🌱 Currently Learning **AI, Automation & Web Development**
-- 💡 Interested in **Software Development & Emerging Technologies**
-- ⚡ Fun Fact: *I love turning ideas into real projects*
-- 📍 Location: **Saharanpur, India**
+🚀 **AI & Automation Enthusiast**  
+💻 Passionate about Technology, Development & Smart Workflows  
+⚡ Exploring AI Agents, n8n Automation & Modern Development  
+🌱 Learning • Building • Growing Every Day  
 
----
-
-## 🚀 Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=aditya8650&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aditya8650&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya8650&layout=compact&theme=tokyonight" />
-</p>
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="left">
-<a href="YOUR_LINKEDIN_LINK"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="YOUR_INSTAGRAM_LINK"><img src="https://skillicons.dev/icons?i=instagram" /></a>
+<p align="center">
+<a href="https://www.linkedin.com/in/aditya-saini-939838367">
+<img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-blue?style=for-the-badge&logo=linkedin">
+</a>
+
+<a href="https://www.instagram.com/pvt_aadi_305">
+<img src="https://img.shields.io/badge/Instagram-@pvt_aadi_305-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
 </p>
 
 ---
 
-## 🧠 Quote
-
-> “Code. Learn. Build. Repeat.” 🚀
-
----
+# 🚀 Tech Stack
 
 <p align="center">
-✨ Thanks for visiting my profile ✨
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,html,css,github,vscode"/>
+
 </p>
+
+---
+
+# ⚡ Currently Exploring
+
+- 🤖 AI Agents & Automation
+- 🔄 n8n Workflow Automation
+- 🌐 Full Stack Development
+- 🚀 Modern Tech Projects
+
+---
+
+# 📈 GitHub Journey
+
+✨ Consistently learning new technologies  
+🔥 Building projects & improving skills every day  
+🎯 Focused on growth, creativity & innovation  
+
+---
+
+<div align="center">
+
+### 💭 Quote of the Day
+*"Building skills today for a smarter tomorrow."*
+
+⭐ From [Aditya Saini](https://github.com/)
+
+</div>
